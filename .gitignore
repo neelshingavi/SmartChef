@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+build/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+model/
+data/
+*.pkl
+.venv/
+venv/
